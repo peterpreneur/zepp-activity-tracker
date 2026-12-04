@@ -13,6 +13,3 @@ Target: Amazfit Bip 6 (square 390x450). See `CLAUDE.md` for the full spec.
 ## Install on a watch
 
     zeus preview    # scan the QR code with the Zepp app (Developer Mode on)
-
-`app.appId` in `app.json` is a placeholder. Replace it with the ID from the
-Zepp Open Platform before publishing.
