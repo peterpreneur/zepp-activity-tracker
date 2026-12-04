@@ -1,0 +1,15 @@
+{
+  "name": "zepp-activity-tracker",
+  "version": "0.1.0",
+  "description": "Zepp OS Mini Program to time daily activities",
+  "main": "app.js",
+  "private": true,
+  "scripts": {
+    "dev": "zeus dev",
+    "build": "zeus build",
+    "preview": "zeus preview"
+  },
+  "devDependencies": {
+    "@zeppos/device-types": "^4.0.0"
+  }
+}
