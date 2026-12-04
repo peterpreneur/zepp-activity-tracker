@@ -1,0 +1,50 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1000001,
+    "appName": "Activity Tracker",
+    "appType": "app",
+    "version": {
+      "code": 1,
+      "name": "0.1.0"
+    },
+    "icon": "icon.png",
+    "vender": "peterpreneur",
+    "description": "Time daily activities and see total hours per activity"
+  },
+  "permissions": ["data:os.device.info", "device:os.local_storage"],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0",
+      "target": "3.0",
+      "minVersion": "3.0"
+    }
+  },
+  "debug": false,
+  "targets": {
+    "bip-6": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/home/index.page",
+            "page/activity/index.page",
+            "page/confirm/index.page",
+            "page/summary/index.page"
+          ]
+        }
+      },
+      "platforms": [
+        { "st": "s", "deviceSource": 9765120 },
+        { "st": "s", "deviceSource": 9765121 },
+        { "st": "s", "deviceSource": 10158337 }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Activity Tracker"
+    }
+  },
+  "defaultLanguage": "en-US"
+}
